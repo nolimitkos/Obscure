@@ -1,4 +1,3 @@
-
 name: Obscure Android APK
 
 on:
@@ -30,6 +29,10 @@ jobs:
           node-version: '22'
           cache: npm
           cache-dependency-path: web-ui/package-lock.json
+
+      - name: Install web UI dependencies
+        working-directory: web-ui
+        run: npm ci
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
