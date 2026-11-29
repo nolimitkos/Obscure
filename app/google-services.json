@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "742594408431",
+    "project_id": "obscure-11e4d",
+    "storage_bucket": "obscure-11e4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:742594408431:android:8902f618bbd638fd99101a",
+        "android_client_info": {
+          "package_name": "lastchat.rikkafork.cocolal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtIhPiVC_6tMtOWTuWG9wFW2ehExwvrDk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:742594408431:android:002553c064890ae599101a",
+        "android_client_info": {
+          "package_name": "lastchat.rikkafork.cocolal.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtIhPiVC_6tMtOWTuWG9wFW2ehExwvrDk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
