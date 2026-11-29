@@ -132,7 +132,7 @@ fun ToolCallItem(
                         "list_sandbox_files", "delete_sandbox_file", "import_attachment" -> Icons.Rounded.Terminal
                         "workspace_shell" -> Icons.Rounded.Terminal
                         "workspace_read_file", "workspace_write_file", "workspace_edit_file" -> Icons.Rounded.Description
-                        "workspace_apply_changes" -> Icons.Rounded.EditNote
+                        "workspace_apply_changes" -> Icons.Rounded.Edit
                         "workspace_view_image" -> Icons.Rounded.Image
                         in WORKSPACE_TOOLS -> Icons.Rounded.Computer
                         else -> Icons.Rounded.Build

@@ -235,7 +235,7 @@ internal fun getTimelineIcon(entry: TimelineEntry): ImageVector {
             "read_sandbox_file", "list_sandbox_files", "delete_sandbox_file" -> Icons.Rounded.Terminal
             "workspace_shell" -> Icons.Rounded.Terminal
             "workspace_read_file", "workspace_write_file", "workspace_edit_file" -> Icons.Rounded.Description
-            "workspace_apply_changes" -> Icons.Rounded.EditNote
+            "workspace_apply_changes" -> Icons.Rounded.Edit
             "workspace_view_image" -> Icons.Rounded.Image
             "manage_skills" -> Icons.Rounded.Category
             else -> if (entry.toolName.startsWith("workspace_")) Icons.Rounded.Computer else Icons.Rounded.Build

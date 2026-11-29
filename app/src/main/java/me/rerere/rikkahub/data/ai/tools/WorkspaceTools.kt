@@ -349,7 +349,7 @@ private fun createZipTool(
     description = "Manage ZIP archives in the Linux workspace. Actions: list, extract, create. Inspection is read-only; extraction validates paths, rejects symlinks and traversal, and limits archive entries and total extracted size. Paths must be absolute inside Rootfs.",
     parameters = {
         InputSchema.Obj(properties = buildJsonObject {
-            put("action", buildJsonObject { put("type", "string"); put("enum", JsonArray(listOf("list", "extract", "create"))); put("description", "Archive operation") })
+            put("action", buildJsonObject { put("type", "string"); put("enum", JsonArray(listOf(JsonPrimitive("list"), JsonPrimitive("extract"), JsonPrimitive("create")))); put("description", "Archive operation") })
             put("archive", buildJsonObject { put("type", "string"); put("description", "Absolute ZIP archive path") })
             put("destination", buildJsonObject { put("type", "string"); put("description", "Destination directory for extract or output ZIP for create") })
             put("source", buildJsonObject { put("type", "string"); put("description", "Source directory for create") })
